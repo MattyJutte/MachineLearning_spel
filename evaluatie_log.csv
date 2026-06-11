@@ -1,0 +1,6 @@
+episode,stap,score_voor_keuze,huidig_getal,keuze,nieuw_getal,goed,score_na_keuze,beloning,wiskundig_beste_keuze,keuze_was_optimaal,epsilon
+1,1,0,4,hoger,17,True,1,1.0,hoger,True,0.0
+1,2,1,17,lager,8,True,2,1.0,lager,True,0.0
+1,3,2,8,hoger,19,True,3,1.0,hoger,True,0.0
+1,4,3,19,lager,19,True,4,1.0,lager,True,0.0
+1,5,4,19,lager,8,True,5,1.0,lager,True,0.0
